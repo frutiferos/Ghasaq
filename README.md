@@ -9,7 +9,7 @@ The most minimal and best integrated prayer widget app, made for Saudis.
 - Also counts down to sunrise, midnight and Sahar
 - Black or clear background
 - 24 Saudi cities, Umm al-Qura times
-- 24-hour or AM/PM
+- 24-hour or 12-hour format
 - No internet, no ads, no tracking
 
 <p>
@@ -25,8 +25,6 @@ The most minimal and best integrated prayer widget app, made for Saudis.
 If the countdown freezes, turn off battery optimization for the app.
 
 ## Good to know
-
-Ghasaq (غسق) is the dark of the night, from the verse on prayer times in Al-Isra (17:78).
 
 Midnight is halfway between Maghrib and Fajr. Sahar is the start of the last third of the night.
 
