@@ -7,6 +7,6 @@ javac -nowarn -source 8 -target 8 -bootclasspath $J -d out/cls $(find src out/ge
 dalvik-exchange --dex --min-sdk-version=21 --output=out/classes.dex out/cls
 (cd out && aapt add a.apk classes.dex)
 zipalign -f 4 out/a.apk out/b.apk
-[ -f key.jks ] || keytool -genkeypair -keystore key.jks -storepass:env KEY_PASS -alias k -keyalg RSA -keysize 2048 -sigalg SHA256withRSA -startdate -365d -validity 12000 -dname CN=PrayerTimes 2>/dev/null
-apksigner sign --ks key.jks --ks-pass env:KEY_PASS --min-sdk-version 21 --v3-signing-enabled false --out PrayerTimes.apk out/b.apk
-apksigner verify -v --min-sdk-version 21 PrayerTimes.apk
+[ -f key.jks ] || keytool -genkeypair -keystore key.jks -storepass:env KEY_PASS -alias k -keyalg RSA -keysize 2048 -sigalg SHA256withRSA -startdate -365d -validity 12000 -dname CN=Ghasaq 2>/dev/null
+apksigner sign --ks key.jks --ks-pass env:KEY_PASS --min-sdk-version 21 --v3-signing-enabled false --out Ghasaq.apk out/b.apk
+apksigner verify -v --min-sdk-version 21 Ghasaq.apk

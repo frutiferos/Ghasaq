@@ -1,4 +1,4 @@
-# Prayer Times
+# Ghasaq · غسق
 
 A minimal prayer times widget for Android, made for Saudi Arabia.
 
@@ -25,6 +25,8 @@ A minimal prayer times widget for Android, made for Saudi Arabia.
 If the countdown freezes, turn off battery optimization for the app.
 
 ## Good to know
+
+Ghasaq (غسق) is the dark of the night, from the verse on prayer times in Al-Isra (17:78).
 
 Midnight is halfway between Maghrib and Fajr. Sahar is the start of the last third of the night.
 
