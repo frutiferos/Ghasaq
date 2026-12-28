@@ -1,6 +1,6 @@
 # Ghasaq · غسق
 
-A minimal prayer times widget for Android, made for Saudi Arabia.
+The most minimal and best integrated prayer widget app, made for Saudis.
 
 ![The widget: time left, time passed, and the clear version](docs/widget.png)
 
