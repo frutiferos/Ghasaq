@@ -1,4 +1,4 @@
-package com.frutiferos.prayertimes;
+package io.github.frutiferos.prayertimes;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
@@ -13,7 +13,7 @@ import android.util.TypedValue;
 import android.widget.RemoteViews;
 
 public class PrayerWidget extends AppWidgetProvider {
-    private static final String TICK = "com.frutiferos.prayertimes.TICK";
+    private static final String TICK = "io.github.frutiferos.prayertimes.TICK";
 
     static boolean is24(Context c) {
         return c.getSharedPreferences("settings", 0).getBoolean("h24", true);

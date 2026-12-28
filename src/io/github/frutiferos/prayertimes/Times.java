@@ -1,4 +1,4 @@
-package com.frutiferos.prayertimes;
+package io.github.frutiferos.prayertimes;
 
 import java.util.Locale;
 

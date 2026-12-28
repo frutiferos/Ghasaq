@@ -1,4 +1,4 @@
-package com.frutiferos.prayertimes;
+package io.github.frutiferos.prayertimes;
 
 import android.app.Activity;
 import android.app.AlertDialog;

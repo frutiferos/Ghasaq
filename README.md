@@ -38,3 +38,7 @@ On Ubuntu:
 sudo apt install aapt apksigner zipalign dalvik-exchange android-sdk-platform-23 default-jdk
 KEY_PASS=your-password bash build.sh
 ```
+
+## License
+
+[GPL-3.0](LICENSE)
